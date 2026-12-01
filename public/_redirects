@@ -1,0 +1,7 @@
+# Permanent redirects for pages that were removed or merged (Cloudflare Pages).
+/docs/howto                      /docs/howto/create_list    301
+/docs/howto.html                 /docs/howto/create_list    301
+/docs/howto/trakt_to_radarr      /docs/third-party/radarr   301
+/docs/howto/trakt_to_radarr.html /docs/third-party/radarr   301
+/docs/third-party/sonarr         /docs/third-party/radarr   301
+/docs/third-party/sonarr.html    /docs/third-party/radarr   301
