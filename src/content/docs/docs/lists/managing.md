@@ -1,0 +1,45 @@
+---
+title: Managing your lists
+description: My Lists, filtering and sorting list pages, custom order, artwork and refresh options.
+---
+
+## My Lists
+
+[My Lists](https://mdblist.com/mylists/) has a tab for each [list type](/docs/list_types), with a count on each. Your last-used tab is remembered.
+
+- **Search:** find a list by name or tag across all tabs. On desktop, press `/`.
+- **Reorder:** click **Reorder Lists**, then drag the grip handle (desktop) or use the arrow buttons (phones).
+- **Liked:** lists from other members that you've liked.
+- **Shared with Me:** [collaborative lists](/docs/lists/collaborative) you've joined.
+
+## Filter and sort a list
+
+Every list page has a **Filters** menu with **Genre**, **Age** (Common Sense Media age) and **Release** (released or upcoming), on top of the usual sort options. You can also sort by **JustWatch Rank**, which shows the rank for every ranked title, not just the top 500.
+
+### Custom order
+
+1. Sort the list however you like.
+2. Choose **Actions → Start Custom Order from this View**.
+3. Drag items into place (on phones, use **Actions → Reorder** and the arrow buttons).
+4. Click **Save Order**. Custom Order also becomes the list's default sort.
+
+## Artwork
+
+Supporters can personalise how titles and lists look. Everyone who visits your lists and dashboard sees your picks.
+
+- **Custom posters and backdrops** for any title.
+- **A custom backdrop** for a list.
+- **A dashboard background:** pin one title's backdrop, keep the hourly shuffle, or turn it off.
+
+## Keeping lists up to date
+
+How often lists refresh depends on your [supporter tier](/docs/supporter). Supporters also get:
+
+- **Update on edit:** the list refreshes as soon as you change its filters.
+- **Priority updates:** chosen lists refresh every 4–5 hours (Standard tier and up).
+- **Refresh schedule:** set a list to refresh every 12 hours, daily, weekly or monthly.
+- **Exclude items:** hide specific titles from a dynamic list even when they match.
+- **Append to a static list:** add every item from another list in one go.
+- **Clone and update:** copy a list and keep the copy updating (Standard tier and up).
+
+Lists on free accounts stop updating after 120 days without a login. See [Inactivity period](/docs/supporter#inactivity-period).
