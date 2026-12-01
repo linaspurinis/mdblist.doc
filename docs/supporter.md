@@ -137,6 +137,17 @@ Not sure what each list type means? See [List Types](/docs/list_types).
                 <td>15</td>
             </tr>
             <tr>
+                <td>Liked Lists</td>
+                <td>8</td>
+                <td>20</td>
+                <td>60</td>
+                <td>80</td>
+                <td>120</td>
+                <td>300</td>
+                <td>400</td>
+                <td>600</td>
+            </tr>
+            <tr>
                 <td>External Lists</td>
                 <td>1</td>
                 <td>4</td>
