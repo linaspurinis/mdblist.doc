@@ -34,7 +34,7 @@ MDBList also has AI generated, static, feed and external lists, and you can like
 
 ## Use your list
 
-- [Radarr](/docs/third-party/radarr) and [Sonarr](/docs/third-party/sonarr) as a custom list
+- [Radarr and Sonarr](/docs/third-party/radarr) as a custom list
 - [Plex](/docs/third-party/plex) collections or playlists, or with [Kometa](/docs/third-party/kometa)
 - [Stremio](/docs/third-party/stremio) catalogs through the official MDBList addon
 - [Kodi](/docs/third-party/kodi), [Jellyfin and Emby](/docs/third-party/jellyfin_emby) through add-ons and community apps

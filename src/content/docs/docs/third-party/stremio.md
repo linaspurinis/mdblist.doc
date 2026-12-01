@@ -1,33 +1,43 @@
 ---
 title: Stremio
+description: "The official MDBList Stremio addon: your watchlist, Up Next and lists as catalogs, with activity sync back to MDBList."
 sidebar:
-  order: 1
+  order: 5
 ---
 
-<img src="/assets/images/stremio.png" alt="Stremio integration" width="400"/>
+<img src="/assets/images/stremio.png" alt="Stremio" width="320"/>
 
+## Official MDBList addon (beta)
 
+The MDBList addon brings your library into Stremio and other compatible apps, such as Nuvio. No third-party addon is needed.
 
-Stremio offers a secure, modern and seamless entertainment experience. With its easy-to-use interface and diverse content library, including 4K HDR support, users can enjoy their favorite movies and TV shows across all their devices. And with its commitment to security, Stremio is the ultimate choice for a worry-free, high-quality streaming experience.
+Catalog or sync | What it does
+--- | ---
+Watchlist | Movies and shows to watch, as separate rows
+Up Next | Your in-progress shows; click one to jump to the next episode
+Continue Watching | Movies paused on any device
+Your lists | Any of your dynamic, static, AI or feed lists, plus lists you've liked, in the order you choose
+Playback and watched sync (early access) | Scrobbles and watched/unwatched status from Stremio to MDBList
+Library → Collection (early access) | Your Stremio Library becomes your MDBList collection
 
-## Stremio Add-ons Support
+### Set up
 
-Following add-ons support MDBList
+1. Open [Preferences → Stremio integration](https://mdblist.com/preferences/#stremio) and click **Choose lists**.
+2. Optionally turn on activity sync to send playback and library changes to MDBList.
+3. Click **Generate Addon URL**, then **Install in Stremio**. In Stremio Web or Nuvio (Settings → Addons) you can paste the URL instead.
 
-## MDBList
+Changed your lists later? Reinstall from the same URL.
 
-Addon for MDBList custom lists, optionally supports rating posters from RPDB
+:::note
+Catalog refreshes count toward your daily [API limit](/docs/api). Activity sync currently works with Stremio 5 Desktop and Stremio Web.
+:::
 
-* [MDBList](https://stremio-addons.com/mdblist.html)
+### Legacy integration
 
-## Mediafusion 
-Media Fusion Add-On For Stremio & Kodi
+The older Stremio integration is still available under **Legacy** in the same Preferences section if you prefer it.
 
-* [Mediafusion](https://mediafusion.elfhosted.com/configure)
-* [GitHub](https://github.com/mhdzumair/MediaFusion)
+## Community addons
 
-## Ratings
-Addon for Stremio
-* [Ratings](https://47623cd32ba8-stremio-addon-ratings.baby-beamup.club/configure/#/home)
-
-### For more information, visit [Stremio](https://www.stremio.com).
+- [AIOMetadata](https://aiometadata.elfhosted.com/): metadata addon with a choice of sources.
+- [SyncriBullet](https://56bca7d190fc-syncribullet.baby-beamup.club): syncs your watchlist with other services.
+- [MediaFusion](https://mediafusion.elfhosted.com/configure): addon for Stremio and Kodi with MDBList list support.
