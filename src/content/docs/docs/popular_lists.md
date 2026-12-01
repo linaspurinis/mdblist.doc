@@ -7,6 +7,8 @@ sidebar:
 
 These lists are populated and refreshed automatically. Pick them in the **Popular lists** dropdown on the search page to combine them with your own filters, or open them directly under [Official Lists](https://mdblist.com/toplists/).
 
+![The Most Watched Movies (Past Year) chart](/assets/images/v2/official_list.webp)
+
 ## MDBList charts
 
 Built from what MDBList members watch, rate and add to their watchlists.

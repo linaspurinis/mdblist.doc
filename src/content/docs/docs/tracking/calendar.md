@@ -32,6 +32,8 @@ Disc release dates from Blu-ray.com, including formats and editions, can be adde
 
 [Releases](https://mdblist.com/releases/) shows what's coming to **Streaming**, **Theatrical**, **Digital** and **4K & Blu-ray** in one place.
 
+![The Releases hub](/assets/images/v2/releases.webp)
+
 - Switch between **Popular** and **My Watchlist**.
 - Filter disc releases by format and country, or show only movies coming to 4K for the first time.
 

@@ -7,6 +7,8 @@ sidebar:
 
 [Franchises](https://mdblist.com/franchises/) tracks movie franchises and how much of each you've seen.
 
+![The Franchises page](/assets/images/v2/franchises.webp)
+
 ## What's included
 
 - **About 800 franchises** from TMDb collections.

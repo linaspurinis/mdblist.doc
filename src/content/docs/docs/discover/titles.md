@@ -5,15 +5,23 @@ sidebar:
   order: 1
 ---
 
+![A movie page on MDBList](/assets/images/v2/title_hero.webp)
+
 ## Ratings
 
 Each title shows ratings from IMDb, TMDb, Trakt, Letterboxd, Rotten Tomatoes (critics and audience), Metacritic, RogerEbert, MyAnimeList and others, along with the MDBList [Score](/docs/score).
 
+![Ratings from IMDb, Trakt, TMDb, Letterboxd, Rotten Tomatoes, Metacritic and RogerEbert](/assets/images/v2/title_ratings.webp)
+
 Episodes show IMDb and TMDb ratings. The **episode rating matrix** on show pages colours every episode by score, and **Save image** exports it as a PNG.
+
+![Episode rating matrix for Breaking Bad](/assets/images/v2/show_matrix.webp)
 
 ## Parental guide
 
 Click **Parental** to see what's inside a title, category by category: **Age**, **Violence**, **Nudity**, **Profanity** and **Alcohol**.
+
+![The Parental panel on a movie page](/assets/images/v2/title_parental.webp)
 
 - **Sources:** official ratings come from Common Sense Media and the IMDb Parents Guide. For popular titles with neither, MDBList estimates them with AI.
 - **Community votes:** rate each category as None, Mild, Moderate or Severe, suggest an age, and add a short note (mark it as a spoiler if needed).

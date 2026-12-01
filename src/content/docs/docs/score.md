@@ -5,9 +5,7 @@ sidebar:
   order: 5
 ---
 
-![](/assets/images/mdblistscore.png)
-
-*Older screenshot: a score of 88 here is shown as 8.8 today.*
+![MDBList Score of 8.6 from 8 sources, with the members rating and histogram below](/assets/images/v2/score_badge.webp)
 
 The MDBList Score combines ratings from IMDb, TMDb, Trakt, Letterboxd, Rotten Tomatoes, Metacritic and other sources into one number from 0 to 10 (for example 8.0), the same scale as your own ratings. Until July 2026 it was shown from 0 to 100.
 
