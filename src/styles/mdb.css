@@ -507,3 +507,10 @@ nav.sidebar .sl-badge.caution {
 :root[data-theme='light'] nav.sidebar .sl-badge.caution {
 	color: #d4a017;
 }
+
+/* Logos drawn in white (Kodi, Stremio, Trakt) vanish on the light theme: give them a dark tile. */
+:root[data-theme='light'] .sl-markdown-content img:is([src$='kodi.png'], [src$='stremio.png'], [src$='trakt.svg']) {
+	background: #0f1219;
+	padding: 14px 20px;
+	box-sizing: content-box;
+}
