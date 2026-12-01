@@ -32,7 +32,7 @@ Lists as collections or playlists | MDBList → Plex
 3. Under **Sync Options**, turn on what you want: **Watchlist**, **Ratings**, **Library** and **Watch History**. Then click **Save Options**.
 4. Use **Test Your Connection** to check that MDBList can reach your server.
 
-![Plex](</assets/images/plex_setup.png>)
+![Plex Sync settings in Preferences](/assets/images/v2/pref_plex.webp)
 
 :::caution[Server must be reachable]
 Everything except watchlist sync needs MDBList to reach your Plex server directly. If it can't, only watchlist sync runs. You can enter a custom server URL in Preferences if Plex reports the wrong address.

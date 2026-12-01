@@ -13,6 +13,8 @@ sidebar:
 - An activity heatmap for the last 12 months.
 - A **Watch Gallery** of posters, month by month.
 
+![The Stats page](/assets/images/v2/stats.webp)
+
 You can choose which sections appear, and in what order, in Preferences. A summary also appears on your dashboard.
 
 This year and last year are free. Older years are a supporter extra. Each year's review can be shared as an image card or story.
@@ -20,6 +22,8 @@ This year and last year are free. Older years are a supporter extra. Each year's
 ## Achievements
 
 Earn badges for watching, streaks, exploring genres, finishing franchises, commenting, building lists and more. See yours on [your achievements page](https://mdblist.com/me/achievements/).
+
+![Achievements with progress toward the next tier](/assets/images/v2/achievements.webp)
 
 - **Tiers:** each badge goes from Bronze to Diamond, and yearly awards reset every January.
 - **Progress:** see how close you are to the next tier.

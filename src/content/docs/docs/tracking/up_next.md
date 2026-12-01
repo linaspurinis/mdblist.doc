@@ -7,6 +7,8 @@ sidebar:
 
 [Up Next](https://mdblist.com/me/upnext/) shows the next episode to watch for every show you've started. It updates as soon as a watch is recorded, whether you mark it yourself or it comes from Plex, Jellyfin, Emby, Kodi, Stremio or Reeel.
 
+![Up Next in grid view](/assets/images/v2/upnext.webp)
+
 ## Views and sorting
 
 - **Grid or List:** List view shows each show as a progress card.

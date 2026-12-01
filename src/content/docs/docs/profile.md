@@ -12,6 +12,8 @@ description: Customise your profile, pick a site theme or design your own.
 
 Open **Theme → Create your own**, or go straight to the [theme editor](https://mdblist.com/preferences/theme/).
 
+![The theme editor](/assets/images/v2/theme_editor.webp)
+
 1. Start from a built-in theme.
 2. Change colours and watch the whole page recolour live.
 3. Save it, then choose **My theme** from the Theme menu on any device.

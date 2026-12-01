@@ -22,6 +22,8 @@ Library → Collection (early access) | Your Stremio Library becomes your MDBLis
 
 ### Set up
 
+![Stremio integration settings in Preferences](/assets/images/v2/pref_stremio.webp)
+
 1. Open [Preferences → Stremio integration](https://mdblist.com/preferences/#stremio) and click **Choose lists**.
 2. Optionally turn on activity sync to send playback and library changes to MDBList.
 3. Click **Generate Addon URL**, then **Install in Stremio**. In Stremio Web or Nuvio (Settings → Addons) you can paste the URL instead.

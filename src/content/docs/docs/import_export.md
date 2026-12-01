@@ -7,6 +7,8 @@ description: Bring your history, ratings, watchlist and lists from Trakt, TV Tim
 
 All imports are under [Preferences → Third-Party Imports](https://mdblist.com/preferences/#third-party-imports). You don't need an active connection to the other service: for most of them you upload the export file they give you.
 
+![Third-Party Imports in Preferences](/assets/images/v2/pref_imports.webp)
+
 Service | What to upload | What's imported
 --- | --- | ---
 **Trakt** | The `.zip` from Trakt's own data export | Watchlist, ratings, collection, watched state, watch history and lists

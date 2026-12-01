@@ -45,6 +45,8 @@ MDBList shows awards and nominations from the Oscars, Golden Globes, BAFTA, Emmy
 
   ![Awards chips on a cast page](/assets/images/v2/person_awards.webp)
 
-- **[Awards](https://mdblist.com/awards/) page:** browse every event and year.
+- **[Awards](https://mdblist.com/awards/) page:** browse every event and year, and see how many winners you've watched.
+
+![The Awards page](/assets/images/v2/awards.webp)
 
 Awards are also returned by the [API](/docs/api).

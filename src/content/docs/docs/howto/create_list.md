@@ -20,6 +20,8 @@ Prefer to add only the filters you need? Click the tags button next to the list/
 
 Open **Create List based on current search**, enter a name and an optional description, then click **Create dynamic list**.
 
+![The search form with the Create List section open](/assets/images/v2/search_create.webp)
+
 You can also click **Create Static List** to save a one-time snapshot of the current results that you then edit by hand, or **Save Filter** to keep the search for later without creating a list.
 
 ## 3. Wait for it to populate

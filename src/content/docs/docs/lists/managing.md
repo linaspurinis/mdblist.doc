@@ -7,6 +7,8 @@ description: My Lists, filtering and sorting list pages, custom order, artwork a
 
 [My Lists](https://mdblist.com/mylists/) has a tab for each [list type](/docs/list_types), with a count on each. Your last-used tab is remembered.
 
+![My Lists with tabs for each list type](/assets/images/v2/mylists.webp)
+
 - **Search:** find a list by name or tag across all tabs. On desktop, press `/`.
 - **Reorder:** click **Reorder Lists**, then drag the grip handle (desktop) or use the arrow buttons (phones).
 - **Liked:** lists from other members that you've liked.
