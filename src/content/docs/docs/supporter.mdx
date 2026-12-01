@@ -1,0 +1,49 @@
+---
+title: Become a Supporter
+description: Supporter tiers, limits and perks for mdblist.com.
+tableOfContents: false
+sidebar:
+  label: Supporter
+---
+
+import TierCards from '../../../components/TierCards.astro';
+import TierTable from '../../../components/TierTable.astro';
+import { extras, PATREON_URL } from '../../../data/supporter';
+
+<div class="mdb-wide">
+
+Supporting MDBList pays for the servers that keep your lists updating around the clock and funds new features. As a thank you, every tier raises your limits and unlocks extra perks. Pledges are monthly on Patreon and you can change or cancel at any time.
+
+<TierCards />
+
+## Compare tiers
+
+Not sure what each list type means? See [List Types](/docs/list_types).
+
+<TierTable />
+
+### Included with every supporter tier
+
+<ul class="mdb-extras">
+	{extras.map((item) => <li>{item}</li>)}
+</ul>
+
+## Shared lists
+
+You can share a static list with people you follow and they can add and remove items on it. Everyone, including free accounts, can share 1 list with 1 collaborator; supporters can share more lists with more people (see the table above). Pending invites count toward the collaborator limit.
+
+If your support ends or you move to a lower tier, your earliest shared lists and their earliest collaborators stay active up to your new limits. Sharing on the rest is paused, not deleted: those collaborators can't see or edit the list until your limits allow it again.
+
+## Inactivity period
+
+Lists on free accounts stop auto-updating after 120 days of inactivity (days since your last login to the site). After 90 days, a warning note is added to the list name and description. Using mdblist.com lists directly with Radarr marks you as active, so it does not trigger inactivity.
+
+Supporter accounts never become inactive.
+
+## Thank you!
+
+Huge thanks to all supporters! Really looking forward to working on many new things and ideas.
+
+<a class="mdb-btn mdb-btn--lg" href={PATREON_URL}>Support on Patreon</a>
+
+</div>

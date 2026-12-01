@@ -1,0 +1,33 @@
+---
+import { tiers, highlights, PATREON_URL } from '../data/supporter';
+import { formatCell } from './format';
+---
+
+<div class="mdb-tiers not-content">
+	{
+		tiers.map((tier, i) => (
+			<article class:list={['mdb-tier', { 'mdb-tier--featured': tier.badge, 'mdb-tier--free': i === 0 }]}>
+				<header>
+					<h3>{tier.name}</h3>
+					{tier.badge && <span class="mdb-pill">{tier.badge}</span>}
+				</header>
+				<p class="mdb-tier__price">
+					{tier.price}
+					{i > 0 && <span>/ month</span>}
+				</p>
+				<ul>
+					{highlights.map((h) => (
+						<li>
+							<b>{formatCell(h.values[i], true)}</b> {h.label}
+						</li>
+					))}
+				</ul>
+				{i === 0 ? (
+					<a class="mdb-btn mdb-btn--ghost" href="https://mdblist.com">Get started</a>
+				) : (
+					<a class="mdb-btn" href={PATREON_URL}>Join on Patreon</a>
+				)}
+			</article>
+		))
+	}
+</div>

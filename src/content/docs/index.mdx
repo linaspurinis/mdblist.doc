@@ -1,0 +1,46 @@
+---
+title: MDBList Docs
+description: Documentation for mdblist.com, the dynamic list manager for movies and shows.
+template: splash
+hero:
+  title: The dynamic list manager for movies and shows
+  tagline: Build auto-updating lists from IMDb, TMDb, Trakt, Letterboxd, Rotten Tomatoes, Metacritic and more, then use them in Radarr, Sonarr, Plex, Stremio and Kodi.
+  image:
+    file: ../../assets/mdblist.png
+  actions:
+    - text: Create your first list
+      link: /docs/howto/create_list
+      icon: right-arrow
+    - text: Go to mdblist.com
+      link: https://mdblist.com
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## What you can do
+
+<CardGrid>
+	<Card title="Powerful list creation" icon="list-format">
+		Combine ratings, keywords, streaming services, cast and release dates into lists that update themselves.
+	</Card>
+	<Card title="Full Trakt integration" icon="random">
+		Sync your watchlist, ratings and progress with Trakt without leaving mdblist.com.
+	</Card>
+	<Card title="Ready-made lists" icon="star">
+		Start from curated lists like Most Pirated Movies, Trakt Trending and IMDb Most Popular, or import lists from Trakt, IMDb, Rotten Tomatoes and others.
+	</Card>
+	<Card title="Works with your stack" icon="puzzle">
+		Feed lists straight into Radarr, Sonarr, Plex, Stremio, Kodi, Kometa and Notifiarr.
+	</Card>
+</CardGrid>
+
+## Start here
+
+<CardGrid>
+	<LinkCard title="List types" description="Dynamic, static, external, feed and AI lists explained." href="/docs/list_types" />
+	<LinkCard title="Third-party apps" description="Connect MDBList to Radarr, Sonarr, Plex, Stremio and more." href="/docs/third-party" />
+	<LinkCard title="API" description="Build on MDBList with the REST API." href="/docs/api" />
+	<LinkCard title="Become a supporter" description="Higher limits, faster updates and extra perks." href="/docs/supporter" />
+</CardGrid>

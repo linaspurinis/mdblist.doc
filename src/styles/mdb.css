@@ -1,0 +1,452 @@
+/* MDBList v2 look for Starlight. Colours and type follow mdbweb's movies/static/theme.css
+   and redesign_v2.css: dark backdrop #0f1219, accent #4f93db, Inter body, Inter Tight headings. */
+
+:root {
+	--sl-font: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--mdb-font-display: 'Inter Tight', 'Inter Variable', Inter, system-ui, sans-serif;
+	--mdb-radius-sm: 6px;
+	--mdb-radius-md: 8px;
+	--mdb-radius-lg: 12px;
+	--mdb-accent: #4f93db;
+	--mdb-accent-hover: #3f83cb;
+	--mdb-yes: #45d16e;
+
+	/* dark (default) */
+	--sl-color-accent-low: #14273d;
+	--sl-color-accent: #4f93db;
+	--sl-color-accent-high: #a9cdf3;
+	--sl-color-white: #f2f5fa;
+	--sl-color-gray-1: #e4e8ee;
+	--sl-color-gray-2: #c4cad4;
+	--sl-color-gray-3: #8a93a3;
+	--sl-color-gray-4: #59616f;
+	--sl-color-gray-5: #2a303c;
+	--sl-color-gray-6: #161b24;
+	--sl-color-black: #0f1219;
+	--mdb-card: #161b24;
+	--mdb-card-raised: #1b212c;
+	--mdb-border: rgba(242, 245, 250, 0.08);
+	--mdb-featured-bg: rgba(79, 147, 219, 0.1);
+	--mdb-glow: rgba(79, 147, 219, 0.18);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #dbe9f8;
+	--sl-color-accent: #3f83cb;
+	--sl-color-accent-high: #1f4f86;
+	--sl-color-white: #0f172a;
+	--sl-color-gray-1: #1e293b;
+	--sl-color-gray-2: #334155;
+	--sl-color-gray-3: #64748b;
+	--sl-color-gray-4: #94a3b8;
+	--sl-color-gray-5: #dfe4ec;
+	--sl-color-gray-6: #eef1f6;
+	--sl-color-gray-7: #ffffff;
+	--sl-color-black: #f6f7fb;
+	--mdb-card: #ffffff;
+	--mdb-card-raised: #ffffff;
+	--mdb-border: rgba(15, 23, 42, 0.1);
+	--mdb-featured-bg: rgba(63, 131, 203, 0.07);
+	--mdb-glow: rgba(63, 131, 203, 0.12);
+	--mdb-yes: #1f9d55;
+}
+
+/* ---- Type ---- */
+h1,
+h2,
+h3,
+h4,
+.site-title,
+.hero h1,
+.sl-markdown-content :is(h1, h2, h3, h4) {
+	font-family: var(--mdb-font-display);
+	letter-spacing: -0.02em;
+}
+h1#_top,
+.hero h1,
+.sl-markdown-content h2 {
+	font-weight: 800;
+}
+.sl-markdown-content h3 {
+	font-weight: 700;
+}
+/* v2's section accent: a short bar before section headings */
+.sl-markdown-content h2::before {
+	content: '';
+	display: inline-block;
+	width: 4px;
+	height: 0.8em;
+	margin-right: 0.6rem;
+	border-radius: 2px;
+	vertical-align: -0.04em;
+	background: var(--mdb-accent);
+}
+
+/* ---- Chrome ---- */
+.site-title {
+	font-weight: 800;
+	font-size: 1.15rem;
+	color: var(--sl-color-white);
+}
+.site-title img {
+	border-radius: var(--mdb-radius-md);
+}
+header.header {
+	background: color-mix(in srgb, var(--sl-color-black) 86%, transparent);
+	backdrop-filter: saturate(140%) blur(10px);
+	border-bottom: 1px solid var(--mdb-border);
+}
+.mdb-header-cta {
+	font-size: var(--sl-text-sm);
+	font-weight: 600;
+	color: var(--sl-color-gray-2);
+	text-decoration: none;
+	padding: 0.35rem 0.7rem;
+	border-radius: var(--mdb-radius-md);
+	white-space: nowrap;
+}
+.mdb-header-cta:hover {
+	color: var(--sl-color-white);
+	background: var(--mdb-border);
+}
+.mdb-header-cta--support {
+	color: #fff;
+	background: var(--mdb-accent);
+}
+.mdb-header-cta--support:hover {
+	color: #fff;
+	background: var(--mdb-accent-hover);
+}
+@media (max-width: 50rem) {
+	.mdb-header-cta:not(.mdb-header-cta--support) {
+		display: none;
+	}
+}
+
+/* Sidebar: pill-shaped active item, like v2's pills */
+nav.sidebar a[aria-current='page'],
+nav.sidebar a[aria-current='page']:hover {
+	background: var(--sl-color-accent-low);
+	color: var(--sl-color-accent-high);
+	font-weight: 600;
+	border-radius: var(--mdb-radius-md);
+}
+:root[data-theme='light'] nav.sidebar a[aria-current='page'] {
+	color: var(--sl-color-accent-high);
+}
+nav.sidebar a {
+	border-radius: var(--mdb-radius-md);
+}
+
+/* ---- Content ---- */
+.sl-markdown-content img {
+	border-radius: var(--mdb-radius-lg);
+	border: 1px solid var(--mdb-border);
+	max-width: min(100%, 720px);
+	height: auto;
+}
+.sl-markdown-content table:not(.not-content table) {
+	border-collapse: separate;
+	border-spacing: 0;
+	border: 1px solid var(--mdb-border);
+	border-radius: var(--mdb-radius-lg);
+	overflow: hidden;
+}
+.sl-markdown-content :not(pre) > code {
+	border-radius: var(--mdb-radius-sm);
+}
+.starlight-aside {
+	border-radius: var(--mdb-radius-md);
+}
+.card,
+.sl-link-card {
+	border-radius: var(--mdb-radius-lg) !important;
+	border-color: var(--mdb-border) !important;
+	background: var(--mdb-card);
+}
+.sl-link-card:hover {
+	border-color: var(--mdb-accent) !important;
+}
+
+/* Hero: soft accent glow from the top left, as in v2's tinted bands */
+[data-has-hero] .main-frame {
+	background: radial-gradient(ellipse 70% 45% at 10% 0%, var(--mdb-glow), transparent 70%) no-repeat;
+}
+.hero img {
+	max-width: 9rem;
+	border-radius: 28px;
+	box-shadow: 0 24px 60px var(--mdb-glow);
+}
+.sl-link-button.primary,
+.action.primary {
+	background: var(--mdb-accent);
+	border-color: var(--mdb-accent);
+	color: #fff;
+	border-radius: var(--mdb-radius-md);
+}
+.action {
+	border-radius: var(--mdb-radius-md);
+}
+
+/* ---- Buttons and pills ---- */
+.mdb-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	padding: 0.55rem 1rem;
+	border-radius: var(--mdb-radius-md);
+	background: var(--mdb-accent);
+	color: #fff !important;
+	font-weight: 600;
+	font-size: var(--sl-text-sm);
+	text-decoration: none !important;
+	transition: background 0.15s ease;
+}
+.mdb-btn:hover {
+	background: var(--mdb-accent-hover);
+}
+.mdb-btn--ghost {
+	background: transparent;
+	color: var(--sl-color-gray-1) !important;
+	box-shadow: inset 0 0 0 1px var(--mdb-border);
+}
+.mdb-btn--ghost:hover {
+	background: var(--mdb-border);
+}
+.mdb-btn--lg {
+	padding: 0.75rem 1.4rem;
+	font-size: var(--sl-text-base);
+}
+.mdb-pill {
+	display: inline-block;
+	padding: 0.15rem 0.55rem;
+	border-radius: 999px;
+	background: var(--mdb-accent);
+	color: #fff;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+/* ---- Supporter page ---- */
+/* The comparison needs more room than a prose page: widen the content column. */
+:root:has(.mdb-wide) {
+	--sl-content-width: 68rem;
+}
+
+/* Let the wide table scroll inside its box instead of stretching the column. */
+.mdb-wide,
+:root:has(.mdb-wide) :is(.main-pane, .content-panel, .sl-container, .sl-markdown-content) {
+	min-width: 0;
+}
+
+.mdb-tiers {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 0.75rem;
+	margin-block: 1.5rem 2.5rem;
+}
+@media (min-width: 72rem) {
+	.mdb-tiers {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+.mdb-tier {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding: 1rem;
+	border-radius: var(--mdb-radius-lg);
+	background: var(--mdb-card);
+	border: 1px solid var(--mdb-border);
+}
+.mdb-tier header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+.mdb-tier h3 {
+	margin: 0;
+	font-size: var(--sl-text-lg);
+	font-weight: 800;
+	color: var(--sl-color-white);
+}
+.mdb-tier--featured {
+	border-color: var(--mdb-accent);
+	background:
+		radial-gradient(ellipse 90% 70% at 0% 0%, var(--mdb-glow), transparent 75%),
+		var(--mdb-card-raised);
+	box-shadow: 0 0 0 1px var(--mdb-accent);
+}
+.mdb-tier__price {
+	margin: 0;
+	font-family: var(--mdb-font-display);
+	font-size: 1.9rem;
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	line-height: 1;
+	color: var(--sl-color-white);
+}
+.mdb-tier__price span {
+	font-family: var(--sl-font);
+	font-size: var(--sl-text-xs);
+	font-weight: 500;
+	color: var(--sl-color-gray-3);
+	letter-spacing: 0;
+	margin-left: 0.25rem;
+}
+.mdb-tier ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.3rem;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+	flex: 1;
+}
+.mdb-tier ul b {
+	color: var(--sl-color-gray-1);
+	font-weight: 700;
+}
+
+/* Comparison table: scrolls sideways on small screens with the feature column pinned. */
+.mdb-compare {
+	max-width: 100%;
+	overflow-x: auto;
+	margin-block: 1rem 2rem;
+	border: 1px solid var(--mdb-border);
+	border-radius: var(--mdb-radius-lg);
+	background: var(--mdb-card);
+}
+.mdb-compare:focus-visible {
+	outline: 2px solid var(--mdb-accent);
+	outline-offset: 2px;
+}
+.mdb-compare table {
+	width: 100%;
+	min-width: 860px;
+	border-collapse: separate;
+	border-spacing: 0;
+	font-size: var(--sl-text-sm);
+	font-variant-numeric: tabular-nums;
+}
+.mdb-compare th,
+.mdb-compare td {
+	padding: 0.6rem 0.75rem;
+	border-bottom: 1px solid var(--mdb-border);
+	text-align: center;
+	vertical-align: middle;
+	color: var(--sl-color-gray-2);
+}
+.mdb-compare tbody:last-child tr:last-child > * {
+	border-bottom: 0;
+}
+.mdb-compare thead th {
+	padding-block: 0.85rem;
+	background: var(--mdb-card);
+	vertical-align: bottom;
+}
+.mdb-compare__tier {
+	display: block;
+	font-family: var(--mdb-font-display);
+	font-weight: 800;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-white);
+	white-space: nowrap;
+}
+.mdb-compare__price {
+	display: block;
+	font-size: var(--sl-text-xs);
+	font-weight: 500;
+	color: var(--sl-color-gray-3);
+}
+.mdb-compare .mdb-compare__feature {
+	position: sticky;
+	left: 0;
+	z-index: 1;
+	text-align: left;
+	font-weight: 500;
+	color: var(--sl-color-gray-1);
+	background: var(--mdb-card);
+	min-width: 200px;
+	box-shadow: inset -1px 0 0 var(--mdb-border);
+}
+.mdb-compare .mdb-compare__feature a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: var(--sl-color-gray-4);
+	text-underline-offset: 3px;
+}
+.mdb-compare .mdb-compare__feature a:hover {
+	color: var(--sl-color-accent-high);
+	text-decoration-color: currentColor;
+}
+.mdb-compare__feature small {
+	display: block;
+	margin-top: 0.1rem;
+	font-size: var(--sl-text-xs);
+	font-weight: 400;
+	color: var(--sl-color-gray-3);
+}
+.mdb-compare__group > * {
+	padding-top: 1.1rem !important;
+	background: var(--mdb-card-raised) !important;
+	font-family: var(--mdb-font-display);
+	font-size: var(--sl-text-xs);
+	font-weight: 800 !important;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--sl-color-gray-3) !important;
+}
+.mdb-compare tbody tr:not(.mdb-compare__group):hover > * {
+	background-color: color-mix(in srgb, var(--sl-color-white) 3%, var(--mdb-card));
+}
+.mdb-compare .is-featured {
+	background: var(--mdb-featured-bg);
+}
+.mdb-compare thead .is-featured {
+	box-shadow: inset 0 3px 0 var(--mdb-accent);
+}
+.mdb-compare .is-yes {
+	color: var(--mdb-yes);
+	font-weight: 700;
+	font-size: 1rem;
+}
+.mdb-compare .is-no {
+	color: var(--sl-color-gray-4);
+}
+
+.mdb-extras {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 0.5rem 1.5rem;
+	padding: 0 !important;
+	list-style: none;
+}
+.mdb-extras li {
+	position: relative;
+	padding-left: 1.6rem;
+	margin: 0 !important;
+}
+.mdb-extras li::before {
+	content: '✓';
+	position: absolute;
+	left: 0;
+	color: var(--mdb-yes);
+	font-weight: 700;
+}
+@media (max-width: 40rem) {
+	.mdb-compare .mdb-compare__feature {
+		min-width: 140px;
+		max-width: 160px;
+	}
+	.mdb-compare th,
+	.mdb-compare td {
+		padding-inline: 0.5rem;
+	}
+}

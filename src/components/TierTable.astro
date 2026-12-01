@@ -1,0 +1,52 @@
+---
+import { tiers, groups } from '../data/supporter';
+import { formatCell } from './format';
+
+const featured = tiers.findIndex((t) => t.badge);
+const cellClass = (value: unknown, i: number) => [
+	value === true && 'is-yes',
+	value === false && 'is-no',
+	i === featured && 'is-featured',
+];
+---
+
+<div class="mdb-compare not-content" role="region" aria-label="Supporter tier comparison" tabindex="0">
+	<table>
+		<thead>
+			<tr>
+				<th scope="col" class="mdb-compare__feature">Feature</th>
+				{
+					tiers.map((tier, i) => (
+						<th scope="col" class:list={[i === featured && 'is-featured']}>
+							<span class="mdb-compare__tier">{tier.name}</span>
+							<span class="mdb-compare__price">{i === 0 ? '0€' : `${tier.price} / mo`}</span>
+						</th>
+					))
+				}
+			</tr>
+		</thead>
+		{
+			groups.map((group) => (
+				<tbody>
+					<tr class="mdb-compare__group">
+						<th scope="rowgroup" class="mdb-compare__feature">{group.label}</th>
+						<td colspan={tiers.length} />
+					</tr>
+					{group.features.map((f) => (
+						<tr>
+							<th scope="row" class="mdb-compare__feature">
+								{f.href ? <a href={f.href}>{f.label}</a> : f.label}
+								{f.note && <small>{f.note}</small>}
+							</th>
+							{f.values.map((v, i) => (
+								<td class:list={cellClass(v, i)}>
+									{v === true ? <span aria-label="Included">✓</span> : v === false ? <span aria-label="Not included">—</span> : formatCell(v)}
+								</td>
+							))}
+						</tr>
+					))}
+				</tbody>
+			))
+		}
+	</table>
+</div>

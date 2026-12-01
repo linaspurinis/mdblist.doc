@@ -1,7 +1,10 @@
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
-run.sh
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# logs and OS files
+npm-debug.log*
 .DS_Store
