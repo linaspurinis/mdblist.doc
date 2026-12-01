@@ -159,6 +159,17 @@ Not sure what each list type means? See [List Types](/docs/list_types).
                 <td>150</td>
             </tr>
             <tr>
+                <td>Trakt Lists as External Lists</td>
+                <td class="no">❌ No</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+            </tr>
+            <tr>
                 <td>Feed Lists</td>
                 <td class="no">❌ No</td>
                 <td>4</td>
@@ -291,6 +302,31 @@ Not sure what each list type means? See [List Types](/docs/list_types).
                 <td>Unlimited</td>
             </tr>
             <tr>
+                <td>Personalized Recommendations</td>
+                <td class="no">❌ No</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+            </tr>
+            <tr>
+                <td>Radarr &amp; Sonarr:<br>
+                    • Library Sync (every 6h, Free weekly)<br>
+                    • One-click Add<br>
+                    • Webhook Notifications</td>
+                <td>Weekly sync only</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+            </tr>
+            <tr>
                 <td>Telegram notifications</td>
                 <td class="no">❌ No</td>
                 <td class="yes">✅ Yes</td>
@@ -383,12 +419,32 @@ Not sure what each list type means? See [List Types](/docs/list_types).
                 <td>300</td>
                 <td>500</td>
             </tr>
+            <tr>
+                <td>Profile Cosmetics (frames, name styles, effects)</td>
+                <td class="no">❌ No</td>
+                <td class="no">❌ No</td>
+                <td class="no">❌ No</td>
+                <td class="no">❌ No</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+                <td class="yes">✅ Yes</td>
+            </tr>
         </tbody>
     </table>
 </div>
 </body>
 </html>
 
+
+All supporters also get:
+
+- iCal calendar feed and Blu-ray.com physical release dates on the Calendar
+- Notifications when items are added to or removed from your lists
+- All FlixPatrol providers and countries for External Lists
+- Refresh data button on movie and show pages
+- Pin a custom backdrop on titles
+- Scheduled list updates from another list
 
 ## Shared lists
 You can share a static list with people you follow and they can add and remove items on it. Everyone, including free accounts, can share 1 list with 1 collaborator; supporters can share more lists with more people (see the table above). Pending invites count toward the collaborator limit.
