@@ -36,6 +36,7 @@ export default defineConfig({
 				SocialIcons: './src/components/HeaderLinks.astro',
 			},
 			lastUpdated: false,
+			routeMiddleware: './src/routeData.ts',
 			sidebar: [
 				{
 					label: 'Getting started',
