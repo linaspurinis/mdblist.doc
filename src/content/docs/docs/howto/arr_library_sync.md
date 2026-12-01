@@ -3,7 +3,14 @@ title: Radarr/Sonarr Library Sync
 sidebar:
   label: Radarr Sonarr Library Sync
   order: 5
+  badge:
+    text: "★"
+    variant: caution
 ---
+
+:::note[Supporter feature]
+This feature is available to [supporters](/docs/supporter).
+:::
 
 ## Full Library Sync (Requires Local Client)
 

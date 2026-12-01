@@ -94,8 +94,8 @@ export const groups: FeatureGroup[] = [
 			{
 				label: 'Radarr & Sonarr',
 				href: '/docs/howto/arr_library_sync',
-				note: 'Library sync every 6 h, one-click add, webhook notifications',
-				values: ['Weekly sync', true, true, true, true, true, true, true],
+				note: 'Library sync, one-click add, webhook notifications',
+				values: SUPPORTERS,
 			},
 			{ label: 'Telegram notifications', href: '/docs/rss/telegram', values: SUPPORTERS },
 			{ label: 'RSS feeds for IFTTT', href: '/docs/rss', values: SUPPORTERS },

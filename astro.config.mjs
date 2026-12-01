@@ -97,7 +97,7 @@ export default defineConfig({
 							items: [
 								{ slug: 'docs/third-party/radarr', label: 'Overview' },
 								{ slug: 'docs/howto/mdblist_to_radarr', label: 'Add a list to Radarr' },
-								{ slug: 'docs/howto/arr_library_sync', label: 'Library sync' },
+								{ slug: 'docs/howto/arr_library_sync', label: 'Library sync', badge: { text: '★', variant: 'caution' } },
 							],
 						},
 						{

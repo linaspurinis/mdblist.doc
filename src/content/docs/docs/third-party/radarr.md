@@ -23,6 +23,10 @@ Using MDBList lists directly in Radarr or Sonarr counts as activity, so lists on
 
 ## MDBList Arr
 
+:::note[Supporter feature]
+Library sync and one-click add are available to [supporters](/docs/supporter). Adding MDBList lists to Radarr and Sonarr as custom lists is free.
+:::
+
 [MDBList Arr](https://github.com/linaspurinis/mdblistarr) is the official self-hosted companion for Radarr, Sonarr and Plex.
 
 - **Library sync (Radarr / Sonarr → MDBList):** see what's already in your library on MDBList and filter by it.
