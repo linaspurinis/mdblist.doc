@@ -10,6 +10,9 @@
 	--mdb-accent: #4f93db;
 	--mdb-accent-hover: #3f83cb;
 	--mdb-yes: #45d16e;
+	/* Wider reading column than Starlight's 45rem, starting next to the sidebar instead of centred. */
+	--sl-content-width: 64rem;
+	--sl-content-margin-inline: 0;
 
 	/* dark (default) */
 	--sl-color-accent-low: #14273d;
@@ -136,6 +139,18 @@ nav.sidebar a[aria-current='page']:hover {
 }
 nav.sidebar a {
 	border-radius: var(--mdb-radius-md);
+}
+
+/* Starlight centres the page between the sidebars and lets the table of contents absorb the
+   leftover width. Instead: fixed-width table of contents, content starting next to the sidebar. */
+@media (min-width: 72rem) {
+	[data-has-sidebar][data-has-toc] .right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		--sl-content-margin-inline: 0;
+		width: calc(100% - var(--sl-sidebar-width));
+	}
 }
 
 /* ---- Content ---- */
