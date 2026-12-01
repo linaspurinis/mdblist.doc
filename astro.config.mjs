@@ -8,6 +8,8 @@ export default defineConfig({
 	build: { format: 'file' },
 	redirects: {
 		'/docs/howto/trakt_to_radarr': '/docs/third-party/radarr',
+		'/docs/third-party/sonarr': '/docs/third-party/radarr',
+		'/docs/howto': '/docs/howto/create_list',
 	},
 	integrations: [
 		starlight({
@@ -36,22 +38,90 @@ export default defineConfig({
 			lastUpdated: false,
 			sidebar: [
 				{
+					label: 'Getting started',
+					items: [
+						{ slug: 'docs/howto/create_list', label: 'Create your first list' },
+						{ slug: 'docs/account', label: 'Account & sign-in' },
+						{ slug: 'docs/import_export', label: 'Import & export' },
+					],
+				},
+				{
 					label: 'Lists',
 					items: [
 						'docs/list_types',
+						{ slug: 'docs/lists/managing', label: 'Managing your lists' },
+						{ slug: 'docs/lists/collaborative', label: 'Collaborative lists' },
+						'docs/external_lists',
+						'docs/popular_lists',
+						'docs/import_from_names',
 						'docs/keywords',
 						'docs/score',
-						'docs/popular_lists',
-						'docs/external_lists',
-						'docs/import_from_names',
 					],
 				},
-				{ label: 'How-To', items: [{ autogenerate: { directory: 'docs/howto' } }] },
-				{ label: 'Third-party', items: [{ autogenerate: { directory: 'docs/third-party' } }] },
-				{ label: 'RSS Feed', items: [{ autogenerate: { directory: 'docs/rss' } }] },
+				{
+					label: 'Tracking',
+					items: [
+						{ slug: 'docs/tracking', label: 'History, ratings & collection' },
+						'docs/tracking/up_next',
+						'docs/tracking/calendar',
+						'docs/tracking/stats',
+					],
+				},
+				{
+					label: 'Discover',
+					items: [
+						'docs/discover/titles',
+						'docs/discover/people',
+						'docs/discover/franchises',
+						'docs/discover/community',
+					],
+				},
+				{
+					label: 'Integrations',
+					items: [
+						{ slug: 'docs/third-party', label: 'Overview' },
+						{ slug: 'docs/third-party/reeel', label: 'Reeel (iOS & Android)' },
+						{
+							label: 'Plex',
+							items: [
+								{ slug: 'docs/third-party/plex', label: 'Plex Sync' },
+								{ slug: 'docs/howto/plex_scrobbler', label: 'Webhook scrobbling' },
+							],
+						},
+						{ slug: 'docs/third-party/jellyfin_emby', label: 'Jellyfin & Emby' },
+						'docs/third-party/kodi',
+						'docs/third-party/stremio',
+						{
+							label: 'Radarr & Sonarr',
+							items: [
+								{ slug: 'docs/third-party/radarr', label: 'Overview' },
+								{ slug: 'docs/howto/mdblist_to_radarr', label: 'Add a list to Radarr' },
+								{ slug: 'docs/howto/arr_library_sync', label: 'Library sync' },
+							],
+						},
+						{
+							label: 'Community apps',
+							items: [
+								{ slug: 'docs/third-party/community', label: 'All community apps' },
+								'docs/third-party/kometa',
+								'docs/third-party/notifiarr',
+							],
+						},
+						{ slug: 'docs/third-party/trakt', label: 'Trakt', badge: { text: 'Changed', variant: 'note' } },
+					],
+				},
+				{
+					label: 'Notifications & RSS',
+					items: [
+						{ slug: 'docs/rss', label: 'RSS feeds' },
+						{ slug: 'docs/rss/telegram', label: 'Telegram via IFTTT' },
+						{ slug: 'docs/rss/zappier', label: 'Discord via Zapier' },
+					],
+				},
 				{
 					label: 'More',
 					items: [
+						{ slug: 'docs/profile', label: 'Profile & themes' },
 						'docs/api',
 						{ slug: 'docs/supporter', badge: { text: 'Perks', variant: 'tip' } },
 					],
