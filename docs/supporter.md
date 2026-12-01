@@ -430,6 +430,17 @@ Not sure what each list type means? See [List Types](/docs/list_types).
                 <td class="yes">✅ Yes</td>
                 <td class="yes">✅ Yes</td>
             </tr>
+            <tr>
+                <td>Custom Site Theme</td>
+                <td class="no">❌ No</td>
+                <td class="yes">✅ Main colours</td>
+                <td class="yes">✅ Main colours</td>
+                <td class="yes">✅ Main colours</td>
+                <td class="yes">✅ All colours</td>
+                <td class="yes">✅ All colours</td>
+                <td class="yes">✅ All colours</td>
+                <td class="yes">✅ All colours</td>
+            </tr>
         </tbody>
     </table>
 </div>
