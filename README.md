@@ -21,4 +21,4 @@ npm run preview  # serve dist/
 
 ## Deploy
 
-Cloudflare Pages: build command `npm run build`, output directory `dist`, Node 22+.
+Cloudflare Pages: build command `npm run build`, output directory `dist`. Node 22 (from `.node-version`; Astro 7 needs 22.23.4 or newer).
