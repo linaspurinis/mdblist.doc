@@ -4,7 +4,7 @@ sidebar:
   label: New Item to Telegram
   order: 1
   badge:
-    text: Supporter
+    text: "★"
     variant: caution
 ---
 

@@ -4,7 +4,7 @@ sidebar:
   label: New Item to Discord
   order: 1
   badge:
-    text: Supporter
+    text: "★"
     variant: caution
 ---
 

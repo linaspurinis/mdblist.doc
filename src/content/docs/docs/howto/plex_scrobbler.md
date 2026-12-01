@@ -5,7 +5,7 @@ sidebar:
   label: Plex webhook scrobbling
   order: 4
   badge:
-    text: Supporter
+    text: "★"
     variant: caution
 ---
 

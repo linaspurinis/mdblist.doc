@@ -492,3 +492,18 @@ nav.sidebar a {
 		padding-inline: 0.5rem;
 	}
 }
+
+/* Supporter pages are marked with a gold star in the sidebar instead of a wrapping "Supporter" label. */
+nav.sidebar .sl-badge.caution {
+	background: none;
+	border: 0;
+	padding: 0;
+	margin-inline-start: 0.35em;
+	font-family: var(--sl-font);
+	font-size: 0.95em;
+	line-height: 1;
+	color: #f2c94c;
+}
+:root[data-theme='light'] nav.sidebar .sl-badge.caution {
+	color: #d4a017;
+}

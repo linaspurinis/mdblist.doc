@@ -4,7 +4,7 @@ sidebar:
   label: Overview
   order: 0
   badge:
-    text: Supporter
+    text: "★"
     variant: caution
 ---
 

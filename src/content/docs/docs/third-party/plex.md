@@ -4,7 +4,7 @@ description: Plex Sync connects MDBList directly to your Plex server for scrobbl
 sidebar:
   order: 2
   badge:
-    text: Supporter
+    text: "★"
     variant: caution
 ---
 
