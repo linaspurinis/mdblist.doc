@@ -11,11 +11,11 @@ Use [Match All] to only include items that match all the selected keywords.
 
 ## Keyword sources
 
-Keywords are added from TMDb, Trakt and IMDb.
+Keywords are added from TMDb and IMDb. Older titles also keep keywords that were imported from Trakt.
 
 ## Keywords added by mdblist.com
 
-In addition to TMDb, Trakt and IMDb keywords, mdblist adds some specific keywords listed below:
+In addition to TMDb and IMDb keywords, mdblist adds some specific keywords listed below:
 
 - `4k-blu-ray` - Added if the movie is listed as released in 4k on https://www.blu-ray.com site
 - `dolby-vision` - Added for `4k-blu-ray` movies with Dolby Vision

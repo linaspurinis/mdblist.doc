@@ -6,6 +6,9 @@ export default defineConfig({
 	site: 'https://docs.mdblist.com',
 	// Emit /docs/supporter.html (served as /docs/supporter) so existing links keep working.
 	build: { format: 'file' },
+	redirects: {
+		'/docs/howto/trakt_to_radarr': '/docs/third-party/radarr',
+	},
 	integrations: [
 		starlight({
 			title: 'MDBList Docs',

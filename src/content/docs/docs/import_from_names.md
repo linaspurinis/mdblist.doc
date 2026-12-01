@@ -4,7 +4,7 @@ sidebar:
   order: 7
 ---
 
-You can import movies and tv shows from list of names. Recognized movies will be added to mdblist and Trakt.tv lists.
+You can import movies and tv shows from list of names. Recognized titles are added to a static list on MDBList.
 
 ## How to import from Names
 

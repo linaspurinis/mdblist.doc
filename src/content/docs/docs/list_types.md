@@ -38,19 +38,23 @@ A feed list has one source, such as a dynamic list, AI list, or external list. W
 
 Feed lists are available to supporters.
 
-## Linked Lists
+## Liked Lists
 
-Linked lists are lists from other MDBList users that you have linked to your account.
+Like any public list from another MDBList user to keep it under **My Lists → Liked**. (These used to be called linked lists.)
 
-They appear in your My Lists page for quick access, but the original list still belongs to the other user. If the owner updates the list, you see the owner list's current contents.
+The list still belongs to its owner. When they update it, you see the current contents. You can use liked lists anywhere you use your own: in Search filters, as a [Stremio](/docs/third-party/stremio) catalog, and through the API.
 
-Use linked lists when you want to follow or reuse another MDBList user's list without cloning it.
+The number of lists you can like depends on your [supporter tier](/docs/supporter).
+
+## Shared Static Lists
+
+You can invite people you follow to add and remove items on one of your static lists. Every account can share 1 list with 1 collaborator. See [Collaborative lists](/docs/lists/collaborative).
 
 ## External Lists
 
 External lists are imported from outside MDBList.
 
-Supported sources include Trakt, IMDb, Letterboxd, Rotten Tomatoes, JustWatch, Plex Watchlist, and other list or RSS sources. After import, the external list can be viewed in MDBList, used as a Search filter source, and used as a feed source. External lists update automatically on the schedule available for your account.
+Supported sources include IMDb, Letterboxd, Rotten Tomatoes, JustWatch, FlixPatrol, Trakt (supporters), Plex Watchlist, and other list or RSS sources. After import, the external list can be viewed in MDBList, used as a Search filter source, and used as a feed source. External lists update automatically on the schedule available for your account.
 
 Read more: [External Lists](/docs/external_lists)
 
@@ -62,5 +66,5 @@ Dynamic | Search filters | Yes | Rule-based lists
 AI Generated | AI prompt | Yes | Natural-language themes
 Static | Manual item selection | No | Hand-picked lists
 Feed | Another source list | Yes, appends new source items | Running collections of discoveries
-Linked | Another MDBList user's list | Follows the original list | Saving lists from other users
-External | Outside sources | Yes | Importing lists from Trakt, IMDb, JustWatch, and similar sources
+Liked | Another MDBList user's list | Follows the original list | Saving lists from other users
+External | Outside sources | Yes | Importing lists from IMDb, Letterboxd, JustWatch and similar sources

@@ -1,10 +1,10 @@
 ---
 title: MDBList Docs
-description: Documentation for mdblist.com, the dynamic list manager for movies and shows.
+description: Documentation for mdblist.com, the dynamic list manager and tracker for movies and shows.
 template: splash
 hero:
-  title: The dynamic list manager for movies and shows
-  tagline: Build auto-updating lists from IMDb, TMDb, Trakt, Letterboxd, Rotten Tomatoes, Metacritic and more, then use them in Radarr, Sonarr, Plex, Stremio and Kodi.
+  title: Lists that build themselves. Tracking that follows you.
+  tagline: Build auto-updating movie and show lists from IMDb, TMDb, Letterboxd, Rotten Tomatoes, Metacritic and more, track what you watch, and use it all in Plex, Jellyfin, Emby, Kodi, Stremio, Radarr and Sonarr.
   image:
     file: ../../assets/mdblist.png
   actions:
@@ -22,25 +22,25 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 ## What you can do
 
 <CardGrid>
-	<Card title="Powerful list creation" icon="list-format">
-		Combine ratings, keywords, streaming services, cast and release dates into lists that update themselves.
+	<Card title="Lists that update themselves" icon="list-format">
+		Combine ratings, keywords, streaming services, cast and release dates into dynamic lists, or describe one in plain words and let AI build it.
 	</Card>
-	<Card title="Full Trakt integration" icon="random">
-		Sync your watchlist, ratings and progress with Trakt without leaving mdblist.com.
+	<Card title="Track everything you watch" icon="rocket">
+		Watch history, ratings, Up Next, a release calendar, stats and achievements, on the web and in the Reeel app.
 	</Card>
-	<Card title="Ready-made lists" icon="star">
-		Start from curated lists like Most Pirated Movies, Trakt Trending and IMDb Most Popular, or import lists from Trakt, IMDb, Rotten Tomatoes and others.
+	<Card title="Ready-made charts" icon="star">
+		Start from trending, most watched and streaming charts, or add lists from IMDb, Letterboxd, JustWatch, FlixPatrol and more.
 	</Card>
-	<Card title="Works with your stack" icon="puzzle">
-		Feed lists straight into Radarr, Sonarr, Plex, Stremio, Kodi, Kometa and Notifiarr.
+	<Card title="Works with your media server" icon="puzzle">
+		Official sync for Plex, Jellyfin, Emby, Kodi and Stremio, plus Radarr, Sonarr, Kometa and many community apps.
 	</Card>
 </CardGrid>
 
 ## Start here
 
 <CardGrid>
-	<LinkCard title="List types" description="Dynamic, static, external, feed and AI lists explained." href="/docs/list_types" />
-	<LinkCard title="Third-party apps" description="Connect MDBList to Radarr, Sonarr, Plex, Stremio and more." href="/docs/third-party" />
-	<LinkCard title="API" description="Build on MDBList with the REST API." href="/docs/api" />
+	<LinkCard title="List types" description="Dynamic, AI, static, feed, liked and external lists explained." href="/docs/list_types" />
+	<LinkCard title="Integrations" description="Connect Plex, Jellyfin, Emby, Kodi, Stremio, Radarr and Sonarr." href="/docs/third-party" />
+	<LinkCard title="Moving from Trakt?" description="Import your history, ratings, watchlist and lists." href="/docs/import_export" />
 	<LinkCard title="Become a supporter" description="Higher limits, faster updates and extra perks." href="/docs/supporter" />
 </CardGrid>

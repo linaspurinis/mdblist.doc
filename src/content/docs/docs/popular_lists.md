@@ -1,51 +1,67 @@
 ---
 title: Popular Lists
+description: Ready-made charts that MDBList keeps up to date, and where each one comes from.
 sidebar:
   order: 5
 ---
 
-The following lists are automatically populated and periodically refreshed. You can find them in the Popular lists dropdown.
+These lists are populated and refreshed automatically. Pick them in the **Popular lists** dropdown on the search page to combine them with your own filters, or open them directly under [Official Lists](https://mdblist.com/toplists/).
 
-## Movies
+## MDBList charts
 
-List | Source or description
+Built from what MDBList members watch, rate and add to their watchlists.
+
+List | What it shows
 --- | ---
-Most Popular Movies [top-20] | List based on vote increase in the last month
-IMDb Most Popular Movies | [https://www.imdb.com/chart/moviemeter/](https://www.imdb.com/chart/moviemeter/)
-IMDb Top Rated Movies | [https://www.imdb.com/chart/top/](https://www.imdb.com/chart/top/)
-Top 10 Pirated Movies of The Week | [https://torrentfreak.com](https://torrentfreak.com/top-10-most-torrented-pirated-movies/)
-Disney+ Top Movies | [https://flixpatrol.com/top10/disney/](https://flixpatrol.com/top10/disney/)
-Netflix Top Movies | [https://flixpatrol.com/top10/netflix/](https://flixpatrol.com/top10/netflix/)
-Trakt Trending Movies | [https://trakt.tv/movies/trending](https://trakt.tv/movies/trending)
-Trakt Popular Movies | [https://trakt.tv/movies/popular](https://trakt.tv/movies/popular)
-Trakt Anticipated Movies | [https://trakt.tv/movies/anticipated](https://trakt.tv/movies/anticipated)
-Trakt Weekend Box Office | [https://trakt.tv/movies/boxoffice](https://trakt.tv/movies/boxoffice)
-Trakt Recommended Movies | [https://trakt.tv/movies/recommended](https://trakt.tv/movies/recommended)
-Trakt Most Watched Movies | [https://trakt.tv/movies/watched](https://trakt.tv/movies/watched)
-Trakt Most Collected Movies | [https://trakt.tv/movies/collected](https://trakt.tv/movies/collected)
-Trakt Most Played Movies | [https://trakt.tv/movies/played](https://trakt.tv/movies/played)
-Trakt Recommended Movies for You | [https://trakt.docs.apiary.io](https://trakt.docs.apiary.io/#reference/recommendations/movies/get-movie-recommendations)
+Trending Movies / Shows | What members are watching right now
+Most Watched Movies / Shows (Last Week) | Most watched by members over the past 7 days
+Most Watched Movies / Shows (Past Year) | Most watched by members over the past 12 months
+Most Anticipated Movies / Shows | Upcoming titles on the most watchlists
+Top 20 / 50 / 500 Most Voted Movies / Shows | Titles with the biggest vote increase in the last month
 
-## TV Shows
+## IMDb
 
-List | Source or description
+List | Source
 --- | ---
-Most Popular TV Shows [top-20] | List based on vote increase in the last month
-Disney+ Top TV Shows | [https://flixpatrol.com/top10/disney/](https://flixpatrol.com/top10/disney/)
-Netflix Top TV Shows | [https://flixpatrol.com/top10/netflix/](https://flixpatrol.com/top10/netflix/)
-Trakt Trending TV Shows | [https://trakt.tv/shows/trending](https://trakt.tv/shows/trending)
-Trakt Popular TV Shows | [https://trakt.tv/shows/popular](https://trakt.tv/shows/popular)
-Trakt Anticipated TV Shows | [https://trakt.tv/shows/anticipated](https://trakt.tv/shows/anticipated)
-Trakt Recommended TV Shows | [https://trakt.tv/shows/recommended](https://trakt.tv/shows/recommended)
-Trakt Most Watched TV Shows | [https://trakt.tv/shows/watched](https://trakt.tv/shows/watched)
-Trakt Most Collected TV Shows | [https://trakt.tv/shows/collected](https://trakt.tv/shows/collected)
-Trakt Most Played TV Shows | [https://trakt.tv/shows/played](https://trakt.tv/shows/played)
-Trakt Recommended TV Shows for You | [https://trakt.docs.apiary.io](https://trakt.docs.apiary.io/#reference/recommendations/shows/get-movie-recommendations)
+IMDb: Moviemeter | [imdb.com/chart/moviemeter](https://www.imdb.com/chart/moviemeter/)
+IMDb: TVmeter | [imdb.com/chart/tvmeter](https://www.imdb.com/chart/tvmeter/)
+IMDb: Top Rated Movies | [imdb.com/chart/top](https://www.imdb.com/chart/top/)
+IMDb: Top Rated Shows | [imdb.com/chart/toptv](https://www.imdb.com/chart/toptv/)
 
+## TMDb
 
+Popular, Trending and Top Rated, for both movies and shows, plus **TMDB Airing Today**.
 
+## Streaming
 
+List | Source
+--- | ---
+JustWatch Streaming Charts (Movies / Shows) | [JustWatch](https://www.justwatch.com/us/streaming-charts), the official JustWatch integration
+Netflix Top Movies / Shows | [FlixPatrol](https://flixpatrol.com/top10/netflix/)
+Disney+ Top Movies / Shows | [FlixPatrol](https://flixpatrol.com/top10/disney/)
+FlixPatrol Today and Weekly Top | FlixPatrol Top 10 charts for Netflix, Apple TV+, Disney+ and other services
 
-## External Lists
+## Trakt
 
-Didn't find what you were looking for? You can also import lists from different sources. [External Lists](/docs/external_lists)
+Trakt's public charts are still refreshed daily, even though MDBList [no longer syncs with Trakt](/docs/third-party/trakt).
+
+List | Source
+--- | ---
+Trending Movies / Shows | [trakt.tv/movies/trending](https://trakt.tv/movies/trending)
+Popular Movies / Shows | [trakt.tv/movies/popular](https://trakt.tv/movies/popular)
+Anticipated Movies / Shows | [trakt.tv/movies/anticipated](https://trakt.tv/movies/anticipated)
+Weekend Box Office | [trakt.tv/movies/boxoffice](https://trakt.tv/movies/boxoffice)
+Most Watched, Most Played, Most Collected | Each for the week, month, year and all time, for movies and shows
+
+The Trakt "Most Recommended" charts are retired because Trakt no longer provides them.
+
+## Community
+
+List | Source
+--- | ---
+Top 10 Pirated Movies of The Week | [TorrentFreak](https://torrentfreak.com/category/dvdrip/)
+r/movieleaks | [reddit.com/r/movieleaks](https://www.reddit.com/r/movieleaks/)
+
+## Need something else?
+
+You can add almost any list from another site as an [external list](/docs/external_lists).
