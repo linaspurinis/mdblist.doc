@@ -142,5 +142,6 @@ export const extras = [
 	'All FlixPatrol providers and countries for external lists',
 	'Refresh data button on movie and show pages',
 	'Pin a custom backdrop on titles',
-	'Scheduled list updates from another list',
+	'Choose how often each list refreshes: every 12 hours, daily, weekly or monthly',
+	'Append all items from another list to a static list',
 ];
