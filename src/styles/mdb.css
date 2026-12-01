@@ -13,6 +13,10 @@
 	/* Wider reading column than Starlight's 45rem, starting next to the sidebar instead of centred. */
 	--sl-content-width: 64rem;
 	--sl-content-margin-inline: 0;
+	/* Whole layout (sidebar, content, table of contents) stays within this width and is centred;
+	   wider screens just get empty space on both sides. */
+	--mdb-frame: 100rem;
+	--mdb-gutter: max(0px, (100vw - var(--mdb-frame)) / 2);
 
 	/* dark (default) */
 	--sl-color-accent-low: #14273d;
@@ -151,6 +155,29 @@ nav.sidebar a {
 		--sl-content-margin-inline: 0;
 		width: calc(100% - var(--sl-sidebar-width));
 	}
+}
+
+@media (min-width: 50rem) {
+	div.header {
+		max-width: calc(var(--mdb-frame) - 2 * var(--sl-nav-pad-x));
+		margin-inline: auto;
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--mdb-gutter) !important;
+	}
+	[data-has-sidebar] .main-frame {
+		padding-inline-start: calc(var(--sl-content-inline-start) + var(--mdb-gutter));
+		padding-inline-end: var(--mdb-gutter);
+	}
+	/* Keep the gutters the page colour, with a hairline closing off the sidebar's left edge. */
+	[data-has-sidebar] .sidebar-pane {
+		border-inline-start: 1px solid var(--sl-color-hairline-shade);
+	}
+}
+
+/* Pages without a sidebar (the homepage) keep Starlight's centred column. */
+:root:not([data-has-sidebar]) {
+	--sl-content-margin-inline: auto;
 }
 
 /* ---- Content ---- */
