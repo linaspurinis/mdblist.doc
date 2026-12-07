@@ -1,16 +1,16 @@
 ---
 title: Sort order
-description: How ascending and descending work on MDBList, in list pages, search, /json exports and the API.
+description: How ascending and descending work on MDBList, on list pages, in search and in the API.
 sidebar:
   label: Sort order
 ---
 
 MDBList sorts every field in its **natural order**. `asc` always puts the top of a field first: the highest score, the newest release, the most popular title, A before Z. `desc` turns that order around.
 
-This is the same everywhere: list pages and search on the website, `/json` list exports, and the [API](/docs/api).
+This is the same everywhere: list pages and search on the website, and the [API](/docs/api).
 
 :::caution[Not plain ascending and descending]
-In MDBList, `asc` is not "smallest value first". `sort=score&order=asc` returns the **best**-scored titles first, not the worst. If a list you request through the API or `/json` comes back upside down, swap `asc` and `desc`.
+In MDBList, `asc` is not "smallest value first". `sort=score&order=asc` returns the **best**-scored titles first, not the worst. If a list you request through the API comes back upside down, swap `asc` and `desc`.
 :::
 
 ## The sort arrow
@@ -45,9 +45,8 @@ Titles with no date, such as an unreleased film with no release date, stay at th
 
 A list fetched without sort parameters comes back in its own order, the `rank` field, which follows the sort saved on the list. Saving a [Custom Order](/docs/lists/managing#custom-order) makes that order the list's default.
 
-## In URLs and the API
+## In the API
 
-- **`/json` exports** take `sort` and `sortorder`, for example `https://mdblist.com/lists/<user>/<list>/json?sort=released&sortorder=asc` for the newest releases first.
-- **The API** takes `sort` and `order` (`sortorder` works too), for example `sort=tmdbpopular&order=asc` for the most popular titles first. See the [API documentation](https://api.mdblist.com/docs/) for the fields each endpoint supports.
+The API takes `sort` and `order` (`sortorder` works too), for example `sort=tmdbpopular&order=asc` for the most popular titles first. See the [API documentation](https://api.mdblist.com/docs/) for the fields each endpoint supports.
 
 Radarr and Sonarr read lists without sort parameters, so they get the list's own order.
