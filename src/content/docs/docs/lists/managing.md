@@ -40,7 +40,7 @@ How often lists refresh depends on your [supporter tier](/docs/supporter). Suppo
 - **Update on edit:** the list refreshes as soon as you change its filters.
 - **Priority updates:** chosen lists refresh every 4–5 hours (Standard tier and up).
 - **Refresh schedule:** set a list to refresh every 12 hours, daily, weekly or monthly.
-- **Exclude items:** hide specific titles from a dynamic list even when they match.
+- **Exclude items:** hide specific titles from a dynamic list even when they match. To leave titles out of all your lists at once, see [Hide titles you don't want](/docs/lists/not_interested).
 - **Append to a static list:** add every item from another list in one go.
 - **Clone and update:** copy a list and keep the copy updating (Standard tier and up).
 
