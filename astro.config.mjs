@@ -51,6 +51,7 @@ export default defineConfig({
 					items: [
 						'docs/list_types',
 						{ slug: 'docs/lists/managing', label: 'Managing your lists' },
+						{ slug: 'docs/lists/sort_order', label: 'Sort order' },
 						{ slug: 'docs/lists/collaborative', label: 'Collaborative lists' },
 						{ slug: 'docs/lists/not_interested', label: "Hide titles you don't want" },
 						'docs/external_lists',

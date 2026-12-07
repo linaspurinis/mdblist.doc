@@ -16,7 +16,7 @@ description: My Lists, filtering and sorting list pages, custom order, artwork a
 
 ## Filter and sort a list
 
-Every list page has a **Filters** menu with **Genre**, **Age** (Common Sense Media age) and **Release** (released or upcoming), on top of the usual sort options. You can also sort by **JustWatch Rank**, which shows the rank for every ranked title, not just the top 500.
+Every list page has a **Filters** menu with **Genre**, **Age** (Common Sense Media age) and **Release** (released or upcoming), on top of the usual sort options. See [Sort order](/docs/lists/sort_order) for what the sort arrow and ascending/descending mean for each field. You can also sort by **JustWatch Rank**, which shows the rank for every ranked title, not just the top 500.
 
 ### Custom order
 
