@@ -19,9 +19,13 @@ In [My Lists](https://mdblist.com/mylists/), open the **Static** tab and click *
 
 Add titles to it the same way you add to any static list: the static lists button on a title page, or the list button on any poster. The **Add to static lists** window also has **Create New Static List**, so you can make the list the first time you need it.
 
+![The Add to static lists window on a title page, with "Not interested" selected](/assets/images/v2/hide_add_static.webp)
+
 ## 2. Exclude it from your lists
 
-Open the search you build your list from ([Movies](https://mdblist.com/movies/) or [Shows](https://mdblist.com/shows/)), or open one of your dynamic lists and choose to edit it. Under **Lists, Streaming Services, Cast and more**, pick your list in **Popular lists to exclude**. Your own static lists are in that menu's **Your Static Lists** group.
+Open the search you build your list from ([Movies](https://mdblist.com/movies/) or [Shows](https://mdblist.com/shows/)), or open one of your dynamic lists and choose to edit it. Under **Lists, Streaming Services, Cast and more**, pick your list in **Popular lists to exclude**. Your own static lists are in that menu's **Your Static Lists** group, or type the list's name to find it.
+
+![Typing "not" in Popular lists to exclude finds the Not interested static list](/assets/images/v2/hide_exclude_pick.webp)
 
 Then click **Search** and save: **Create dynamic list** for a new list, or the **Edit List** section for an existing one. Every title on your *Not interested* list is now left out, and anything you add to it later drops out at the list's next refresh.
 
