@@ -13,6 +13,7 @@ The [Calendar](https://mdblist.com/calendar/) shows upcoming episodes and movie 
 - Movies on your watchlist.
 - New work from your [Favorite Cast](/docs/discover/people#favorite-cast).
 - Optional popular releases.
+- For supporters, new [releases related to what you've watched](#related-titles-supporters).
 
 Episodes and movies you've already watched are dimmed and marked with a ✓. Clicking an episode opens the episode page. Weeks start on Monday.
 
@@ -31,6 +32,19 @@ Supporters can subscribe to their calendar from Google Calendar, Apple Calendar 
 ### 4K & Blu-ray releases (supporters)
 
 Disc release dates from Blu-ray.com, including formats and editions, can be added to your calendar, iCal feed and notifications. Turn on **4K & Blu-ray** in calendar settings.
+
+### Related titles (supporters)
+
+The **Related Titles** source adds new releases connected to something you've watched:
+
+- **Spin-offs, sequels, prequels and side stories.** You watched Reacher, so the spin-off Neagley shows up. Anime counts too: a new Bunny Girl Senpai movie after you've seen the series.
+- **New titles in a franchise you've seen part of.** If you've watched any Marvel Cinematic Universe title, the next MCU movie or series shows up.
+
+Each release says why it's there, such as "Spin-off of Reacher" or "New in Marvel Cinematic Universe". Titles you've already watched or dropped are left out, and a dropped title doesn't count as watched.
+
+It's off by default. Turn it on separately for the Calendar, the iCal feed and notifications. Movies use their theatrical and digital dates and shows their premiere, as set by your release types.
+
+New seasons of shows you watch aren't part of this source: they come from **In-Progress Shows** and **Completed Shows**.
 
 ## Releases hub
 
