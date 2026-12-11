@@ -11,7 +11,7 @@ Setup | Whose API key | Cost
 --- | --- | ---
 [Personal use](#personal-and-household-use) | Your own | Free, or your supporter tier
 [Apps where users sign in to MDBList](#apps-where-each-user-connects-their-own-account) | Each user's own | No fee
-[Showing ratings to the public](#showing-ratings-to-the-public) | One developer-owned key on your backend | VIP 20 (€20/month)
+[Showing ratings to the public](#showing-ratings-to-the-public) | One developer-owned key on your backend | VIP 20 supporter tier
 
 All setups are subject to the published [request limits](/docs/api#limits) of the account whose key or sign-in is used.
 
@@ -37,7 +37,7 @@ If your app also shows ratings to users who haven't connected an MDBList account
 
 ## Showing ratings to the public
 
-Public websites and apps that show MDBList ratings to people who don't have their own MDBList account need a developer-owned MDBList account on the **VIP 20 tier (€20/month on [Patreon](https://www.patreon.com/mdblist))**. This includes sites and apps supported by ads, subscriptions or in-app purchases. The free plan doesn't cover this use, and we don't offer free commercial exceptions.
+Public websites and apps that show MDBList ratings to people who don't have their own MDBList account need a developer-owned MDBList account on the **VIP 20** [supporter tier](/docs/supporter). This includes sites and apps supported by ads, subscriptions or in-app purchases. The free plan doesn't cover this use, and we don't offer free commercial exceptions.
 
 With VIP 20 you may show the ratings and vote counts the API returns, subject to [third-party rights](#third-party-data-and-logos). Your setup must meet these requirements:
 
@@ -47,7 +47,7 @@ With VIP 20 you may show the ratings and vote counts the API returns, subject to
 - **Attribution.** Show **"Data via MDBList"** with a link to [mdblist.com](https://mdblist.com) wherever ratings appear. You can show links to the original rating sources alongside it.
 - **No redistribution.** Use the data within your own product. Don't resell API access or offer the data as a separate API or dataset.
 
-To get started, subscribe to VIP 20 on Patreon and link it to the MDBList account that owns your backend's API key. The higher limits apply automatically. Usage stays within the published VIP 20 limits.
+To get started, subscribe to VIP 20 on [Patreon](https://www.patreon.com/mdblist) and link it to the MDBList account that owns your backend's API key. The higher limits apply automatically. Usage stays within the published VIP 20 limits.
 
 ### Your own scores
 
