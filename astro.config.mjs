@@ -126,6 +126,7 @@ export default defineConfig({
 					items: [
 						{ slug: 'docs/profile', label: 'Profile & themes' },
 						'docs/api',
+						'docs/api_usage',
 						{ slug: 'docs/supporter', badge: { text: 'Perks', variant: 'tip' } },
 					],
 				},

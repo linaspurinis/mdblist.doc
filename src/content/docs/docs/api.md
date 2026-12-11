@@ -9,6 +9,7 @@ The MDBList API gives access to lists, ratings and metadata, and to your own wat
 
 - **Endpoint:** [https://api.mdblist.com](https://api.mdblist.com)
 - **Documentation:** [https://api.mdblist.com/docs/](https://api.mdblist.com/docs/)
+- **Usage rules:** building a public website or app, or showing ratings to other people? Read [API usage & attribution](/docs/api_usage) first.
 
 ## Getting access
 
@@ -18,7 +19,7 @@ Get your free API key from [Preferences → API](https://mdblist.com/preferences
 
 ### OAuth apps
 
-If you're building an app other people sign in to, register it in the [developer portal](https://mdblist.com/developer/). Users then authorise your app with their MDBList account instead of pasting an API key. Device-code sign-in is supported for TVs and other devices without a keyboard. Users can see and revoke connected apps in Preferences.
+If you're building an app other people sign in to, register it in the [developer portal](https://mdblist.com/developer/). Users then authorise your app with their MDBList account instead of pasting an API key. Device-code sign-in is supported for TVs and other devices without a keyboard. Users can see and revoke connected apps in Preferences. See [API usage & attribution](/docs/api_usage) for what apps may do with the data.
 
 ## Limits
 
