@@ -111,6 +111,23 @@ export const groups: FeatureGroup[] = [
 		],
 	},
 	{
+		label: 'List usage stats',
+		features: [
+			{
+				label: 'People, views and syncs per list',
+				href: '#list-usage-stats',
+				note: 'Your own use left out',
+				values: ['7 days', '30 days', '30 days', '30 days', '90 days', '90 days', '90 days', '90 days'],
+			},
+			{ label: 'Daily graphs and today so far', values: SUPPORTERS },
+			{
+				label: 'Where syncs come from',
+				values: [false, 'By source', 'By source', 'By source', 'Every app', 'Every app', 'Every app', 'Every app'],
+			},
+			{ label: '12-month graph, trends and sorting', values: [false, false, false, false, true, true, true, true] },
+		],
+	},
+	{
 		label: 'Profile',
 		features: [
 			{ label: 'Custom site theme', values: [false, 'Main colours', 'Main colours', 'Main colours', 'All colours', 'All colours', 'All colours', 'All colours'] },
@@ -133,7 +150,7 @@ export const groups: FeatureGroup[] = [
 export const highlights: { label: string; values: Cell[] }[] = [
 	{ label: 'dynamic lists', values: groups[0].features[0].values },
 	{ label: 'static lists', values: groups[0].features[1].values },
-	{ label: 'API calls / day', values: groups[5].features[0].values },
+	{ label: 'API calls / day', values: groups.find((g) => g.label === 'API')!.features[0].values },
 ];
 
 export const extras = [
