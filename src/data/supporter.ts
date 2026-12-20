@@ -156,7 +156,7 @@ export const highlights: { label: string; values: Cell[] }[] = [
 export const extras = [
 	'iCal calendar feed and Blu-ray.com physical release dates on the Calendar',
 	'Notifications when items are added to or removed from your lists',
-	'All FlixPatrol providers and countries for external lists',
+	'More FlixPatrol providers and countries for external lists',
 	'Refresh data button on movie and show pages',
 	'Pin a custom backdrop on titles',
 	'Choose how often each list refreshes: every 12 hours, daily, weekly or monthly',
