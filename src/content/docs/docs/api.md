@@ -37,6 +37,8 @@ Requests per day | 1,000 | 10,000 | 25,000 | 100,000 | 250,000 | 500,000 | 1,000
 
 - **Sync endpoints:** watchlist, watched history, ratings and collection. Collection entries can carry media info (resolution, HDR, audio, channels, 3D) and several copies per title, in a Trakt-compatible format.
 - **Lists:** user lists, external lists and official charts (`/lists/official`), plus `/lists/user/membership` to check which of your static lists contain a title.
+- **Favorites:** `/favorites/items` returns your favorite movies and shows, in your own order.
+- **Genre filters:** `filter_genre` and `filter_genre_exclude` work on lists, watchlist and favorites, for example to split anime from other shows.
 - **Pagination:** use cursor-based pagination (`cursor` and `limit`, up to 1,000 per page) for new integrations. Offset and page pagination still work but are deprecated.
 - **Smaller responses:** `extended=ids_only` returns lightweight TMDb ID snapshots.
 - **Extras:** `append_to_response=poster` for list artwork, and awards data on titles.
