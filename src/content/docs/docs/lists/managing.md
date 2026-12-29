@@ -25,6 +25,17 @@ Every list page has a **Filters** menu with **Genre**, **Age** (Common Sense Med
 3. Drag items into place (on phones, use **Actions → Reorder** and the arrow buttons).
 4. Click **Save Order**. Custom Order also becomes the list's default sort.
 
+## Change a list's URL
+
+Supporters on any tier can change the last part of a list's URL, for example after renaming the list.
+
+1. Open the list and choose **Actions → Change URL**, or choose **Change URL** for the list on [My Lists](https://mdblist.com/mylists/).
+2. Type the new URL and click **Save**.
+
+Old URLs keep opening the list, so shared links and apps such as Radarr, Sonarr and Stremio carry on working. A list keeps up to 5 old URLs. To free one up, click **Remove** next to it; links and apps that still use it will stop working.
+
+If your support ends, the current URL and the old ones keep working, and you can still remove old ones.
+
 ## Artwork
 
 Supporters can personalise how titles and lists look. Everyone who visits your lists and dashboard sees your picks.

@@ -161,4 +161,5 @@ export const extras = [
 	'Pin a custom backdrop on titles',
 	'Choose how often each list refreshes: every 12 hours, daily, weekly or monthly',
 	'Append all items from another list to a static list',
+	'Change a list’s URL, while its old URLs keep working',
 ];
