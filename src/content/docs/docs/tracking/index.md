@@ -17,7 +17,8 @@ Everything personal lives in your **Dashboard**: Overview, Up Next, Watchlist, H
 ## Watch history
 
 - **Custom date:** when marking something watched, you can choose the date.
-- **Watch again:** log another play of something you've already seen.
+- **Watch again:** log another play of something you've already seen. To go through a whole show again with its own progress, [start a rewatch](/docs/tracking/up_next#rewatching-a-show).
+- **Disable rewatch history:** turn this on in Preferences, under **Stats & History**, to keep your first watch. While a movie or episode is marked watched, watching it again adds no play and keeps its watched date. Episodes you watch as part of a rewatch are still logged.
 - **Remove a single watch** from your full history page.
 - **Specials:** optionally track special episodes. They get their own section in Up Next instead of being mixed in.
 - **TVDB numbering:** if you prefer TVDB episode order, turn it on in Preferences. It's used across the site and Reeel, including Up Next and the episode rating matrix. Anime episodes are mapped between TMDb and TVDB even where the two split seasons differently.
