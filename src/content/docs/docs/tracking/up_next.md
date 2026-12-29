@@ -14,10 +14,13 @@ sidebar:
 - **Grid or List:** List view shows each show as a progress card.
 - **Sorting:** choose the order your shows appear in.
 
-## Dropping shows and seasons
+## Skipping episodes and dropping shows
 
+- **Skip an episode** to leave it out of Up Next and continue with the next one. Choose **Skip episode** in the **…** menu on its Up Next card or in an episode list.
+- **Skip a season** to skip every episode in it you haven't watched. Episodes added to the season later aren't skipped.
 - **Drop a show** to remove it from Up Next without deleting your history.
-- **Drop a season** to skip that whole season and continue with the next one.
+
+Skipped episodes stay unwatched, also when you mark the whole season or show watched. To bring them back, choose **Unskip**, or mark the episode itself watched.
 
 Dropped and on-hold shows from TV Time, WeTrakr and SIMKL [imports](/docs/import_export) are kept as dropped.
 
