@@ -43,6 +43,16 @@ Under the rating histogram you can see how many members watched the title, have 
 
 Movies, shows and episodes have discussion threads with replies, spoiler tags and reactions (👍 👎 ❤️ 😂 😱 👏 🫣). Reviews are part of discussions. See [Community](/docs/discover/community).
 
+## Private notes
+
+Keep a note on any movie or show, for example who recommended it or where you stopped. Only you can see your notes.
+
+- **Add one:** click **Add note** on the title's page, or choose it in the **…** menu on a poster.
+- **Read it:** posters of titles with a note show a note icon. Hover over it to read the note, or click it to edit.
+- **Delete it:** open the note and click **Delete**. **Undo** brings it back.
+
+A note can have up to 2,000 characters. Notes are included in your [backup and data export](/docs/import_export#export-your-data).
+
 ## Your own touches
 
 - **Custom poster and backdrop:** supporters can pick the artwork for any title. Visitors to your lists see your picks too.
