@@ -12,7 +12,7 @@ Everything personal lives in your **Dashboard**: Overview, Up Next, Watchlist, H
 
 - **By hand** on any movie, show, season or episode page, on the web or in Reeel.
 - **Automatically** from your media server or player: [Plex](/docs/third-party/plex), [Jellyfin and Emby](/docs/third-party/jellyfin_emby), [Kodi](/docs/third-party/kodi), [Stremio](/docs/third-party/stremio), and [community apps](/docs/third-party/community) such as Nuvio.
-- **By importing** your history from Trakt, TV Time, IMDb, WeTrakr or SIMKL. See [Import & export](/docs/import_export).
+- **By importing** your history from Trakt, TV Time, IMDb, WeTrakr, Letterboxd or SIMKL. See [Import & export](/docs/import_export).
 
 ## Watch history
 
