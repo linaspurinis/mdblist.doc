@@ -18,6 +18,8 @@ description: My Lists, filtering and sorting list pages, custom order, artwork a
 
 When you're signed in, the top of a list page shows how much of the list you've watched, on your own lists and other members'.
 
+![A list page with progress, time left and the Up next card](/assets/images/v2/list_progress.webp)
+
 - **Progress:** how many titles you've seen and started, and the watch time left. Lists over 5,000 items don't show the time.
 - **Up next:** the first title you haven't finished, in the list's current order. For a show, it's the next episode. Click the check to mark it watched, and the card moves on.
 

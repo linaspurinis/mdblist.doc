@@ -47,6 +47,8 @@ Movies, shows and episodes have discussion threads with replies, spoiler tags an
 
 Keep a note on any movie or show, for example who recommended it or where you stopped. Only you can see your notes.
 
+![The Add note dialog on a movie page](/assets/images/v2/title_note.webp)
+
 - **Add one:** click **Add note** on the title's page, or choose it in the **…** menu on a poster.
 - **Read it:** posters of titles with a note show a note icon. Hover over it to read the note, or click it to edit.
 - **Delete it:** open the note and click **Delete**. **Undo** brings it back.
