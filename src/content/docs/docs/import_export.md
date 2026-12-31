@@ -29,21 +29,22 @@ Service | What to upload | What's imported
 
 To turn a plain list of movie or show names into an MDBList list, use [Import from Names](/docs/import_from_names).
 
-## Export your watch history
+## Export your data
 
-Under [Preferences → Data & Privacy](https://mdblist.com/preferences/#data-privacy), you can export your watch history as compressed JSON with TMDb IDs.
+Under [Preferences → Data & Privacy](https://mdblist.com/preferences/#data-privacy), you can export your data as compressed JSON to download and keep.
 
-- The export is prepared in the background.
-- The download is available for 7 days.
-- You can export once every 30 days.
+- **Included:** watch history and progress, rewatches, ratings, watchlist, library, dropped and on-hold shows, favorites, [notes](/docs/discover/titles#private-notes), lists, liked lists and comments.
+- **Not included:** the items of dynamic and external lists (you get their settings and links), watch data of titles without a TMDb ID, and your profile and preferences.
+- The export is prepared in the background, and the download is available for 7 days.
+- You can export once every 30 days, or every 7 days as a [supporter](/docs/supporter).
 
 ## Back up and restore
 
-Backups are for restoring your history on MDBList, not for taking it elsewhere.
+Backups are for restoring your data on MDBList, not for taking it elsewhere.
 
-- **Backup Watch History** saves a snapshot of your current history.
+- **Create Backup** saves a snapshot of your watch history and progress, rewatches, ratings, watchlist, library, dropped and on-hold shows, favorites and notes. Lists, comments and preferences aren't backed up.
 - One backup is kept at a time, and it expires after 7 days.
-- **Restore from Backup** puts that snapshot back.
+- **Restoring** merges the snapshot into your current data. It doesn't replace what you've added since.
 
 ## Keep syncing instead
 
