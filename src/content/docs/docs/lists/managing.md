@@ -14,6 +14,13 @@ description: My Lists, filtering and sorting list pages, custom order, artwork a
 - **Liked:** lists from other members that you've liked.
 - **Shared with Me:** [collaborative lists](/docs/lists/collaborative) you've joined.
 
+## Your progress on a list
+
+When you're signed in, the top of a list page shows how much of the list you've watched, on your own lists and other members'.
+
+- **Progress:** how many titles you've seen and started, and the watch time left. Lists over 5,000 items don't show the time.
+- **Up next:** the first title you haven't finished, in the list's current order. For a show, it's the next episode. Click the check to mark it watched, and the card moves on.
+
 ## Filter and sort a list
 
 Every list page has a **Filters** menu with **Genre**, **Age** (Common Sense Media age) and **Release** (released or upcoming), on top of the usual sort options. See [Sort order](/docs/lists/sort_order) for what the sort arrow and ascending/descending mean for each field. You can also sort by **JustWatch Rank**, which shows the rank for every ranked title, not just the top 500.

@@ -14,6 +14,12 @@ sidebar:
 - **Grid or List:** List view shows each show as a progress card.
 - **Sorting:** choose the order your shows appear in.
 
+## Marking episodes watched
+
+Mark an episode watched on its card and the show's next episode takes its place. If you did it by mistake, click **Undo** in the message that appears.
+
+A show's own page also shows how many episodes you've watched, how many are left and which one is up next. [List pages](/docs/lists/managing#your-progress-on-a-list) have an Up next card too, for the titles on that list.
+
 ## Skipping episodes, On Hold and dropping shows
 
 - **Skip an episode** to leave it out of Up Next and continue with the next one. Choose **Skip episode** in the **…** menu on its Up Next card or in an episode list.
